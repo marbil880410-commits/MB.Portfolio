@@ -12,7 +12,7 @@
 body {
     font-family: Arial, sans-serif;
     color: whitesmoke;
-    background-color:;
+    background-color:url("../images/2.jpg");
 }
 
 /* =========================
@@ -134,7 +134,67 @@ footer {
     color: #ffffff;
     text-align: center;
     padding: 20px;
+    margin-top: 20px;
 }
+/* =========================
+   5. about
+========================= */
+
+.about{
+    flex: 1.5;
+    color: #ffffff;
+   min-height: 100vh;
+   background-image:
+        url("../images/2.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;     
+}
+.about-container {
+    max-width: 1200px;
+    margin: 0 auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+.about-photo {
+    flex: 1;
+}
+.about-photo img {
+    width: 100%;
+    max-width: 200px;
+    height: 200px;
+    padding: 20px;
+    margin-top: 20px;
+
+    object-fit: cover;
+
+    border: 6px solid #ffffff;
+    border-radius: 25px;
+
+    box-shadow: 0 10px 30px
+        rgba(38, 75, 162, 0.25);
+        }
+        .about h1{
+            text-align: center;
+            margin-top: auto;
+            font-size: 32px;
+        }
+    
+.about p {
+    color: #ffffff;
+    background: rgb(28, 39, 79);
+    text-align: center;
+    margin: 20px;
+    padding: 25px;
+    border-radius: 12px;
+    line-height: 1.8;
+   
+}
+
 
 /* =========================
    5. Responsive Design
