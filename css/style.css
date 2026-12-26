@@ -81,10 +81,12 @@ nav a:hover {
             rgba(0, 35, 90, 0.65)
         ),
         url("../images/1.jpg");
+        
+
 
     background-size: cover;
     background-position: center;
-    background-repeat: no-repeat;
+   
 }
 
 .welcome {
@@ -195,12 +197,55 @@ footer {
    
 }
 
+/* =========================
+   6. Experience Grid
+========================= */
+.experience-grid {
+
+    display: flex;
+    gap: 25px;
+    justify-content: space-between;
+    align-items: stretch;
+}
+
+.experience-card {
+    flex: 1;
+    min-width: 0;
+    min-height: 300px;
+
+    background-image: url("../images/4.jpg");
+    background-size: cover;
+    background-position: center;
+
+    color: #170303;
+    text-align: center;
+    padding: 20px;
+    border: 2px solid rgb(31, 31, 119);
+    border-radius: 15px;
+    margin: auto;
+}
+.experience-card h2{
+    font-size: 20px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+.experience-intro{
+    font-size: 20px;
+    color: rgb(196, 201, 114);
+    background-color: #100b6f;
+    padding: 20px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+.experience-container h1{
+    color: rgba(21, 5, 45, 0.25);
+}
 
 /* =========================
    5. Responsive Design
 ========================= */
 
-@media (max-width: 767px) {
+@media (max-width: 750px) {
 
     header {
         flex-direction: column;

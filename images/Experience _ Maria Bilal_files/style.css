@@ -1,0 +1,269 @@
+
+/* =========================
+   1. Global Styles
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: whitesmoke;
+    background-color:url("../images/2.jpg");
+}
+
+/* =========================
+   2. Header
+========================= */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: #ffffff;
+}
+
+/* MB Geometric Logo */
+
+.logo {
+    width: 60px;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #064b91;
+    color: #ffffff;
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 12px;
+}
+
+/* Navigation */
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: #064b91;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #3b82f6;
+}
+
+/* =========================
+   3. Hero Section
+========================= */
+
+.hero {
+    min-height: 85vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 40px 20px;
+
+    background-image:
+        linear-gradient(
+            rgba(0, 35, 90, 0.65),
+            rgba(0, 35, 90, 0.65)
+        ),
+        url("../images/1.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.welcome {
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.hero h2 {
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    line-height: 1.7;
+}
+
+/* Button */
+
+.button {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 14px 30px;
+
+    background-color: #ffffff;
+    color: #064b91;
+
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 6px;
+}
+
+.button:hover {
+    background-color: #dbeafe;
+}
+
+/* =========================
+   4. Footer
+========================= */
+
+footer {
+    background-color: #064b91;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
+/* =========================
+   5. about
+========================= */
+
+.about{
+    flex: 1.5;
+    color: #ffffff;
+   min-height: 100vh;
+   background-image:
+        url("../images/2.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;     
+}
+.about-container {
+    max-width: 1200px;
+    margin: 0 auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+.about-photo {
+    flex: 1;
+}
+.about-photo img {
+    width: 100%;
+    max-width: 200px;
+    height: 200px;
+    padding: 20px;
+    margin-top: 20px;
+
+    object-fit: cover;
+
+    border: 6px solid #ffffff;
+    border-radius: 25px;
+
+    box-shadow: 0 10px 30px
+        rgba(38, 75, 162, 0.25);
+        }
+        .about h1{
+            text-align: center;
+            margin-top: auto;
+            font-size: 32px;
+        }
+    
+.about p {
+    color: #ffffff;
+    background: rgb(28, 39, 79);
+    text-align: center;
+    margin: 20px;
+    padding: 25px;
+    border-radius: 12px;
+    line-height: 1.8;
+   
+}
+
+/* =========================
+   6. Experience Grid
+========================= */
+.experience-grid {
+
+    display: flex;
+    gap: 25px;
+    justify-content: space-between;
+    align-items: stretch;
+}
+
+.experience-card {
+    flex: 1;
+    min-width: 0;
+    min-height: 300px;
+
+    background-image: url("../images/4.jpg");
+    background-size: cover;
+    background-position: center;
+
+    color: #170303;
+    text-align: center;
+    padding: 20px;
+    border: 2px solid rgb(31, 31, 119);
+    border-radius: 15px;
+    margin: auto;
+}
+.experience-card h2{
+    font-size: 20px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+.experience-intro{
+    font-size: 20px;
+    color: rgb(196, 201, 114);
+    background-color: #100b6f;
+    padding: 20px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+.experience-container h1{
+    color: rgba(21, 5, 45, 0.25);
+}
+
+
+
+
+/* =========================
+   5. Responsive Design
+========================= */
+
+@media (max-width: 750px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero h2 {
+        font-size: 18px;
+    }
+}
