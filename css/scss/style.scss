@@ -2,3 +2,529 @@
 @use "tablet";
 @use "desktop";
 @use "desktop_large";
+
+/* =========================
+   2. Header
+========================= */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: #ffffff;
+}
+
+/* MB Geometric Logo */
+
+.logo {
+    width: 60px;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #064b91;
+    color: #ffffff;
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 12px;
+}
+
+/* Navigation */
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #86c1dd;
+}
+
+ul li {
+  float: left;
+}
+
+ul li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+ul li a:hover {
+  background-color: #0f4b65;
+    color: #0f172a;
+    box-shadow: 0 0 30px #0f4b65;
+    transform: translate(-2px);
+}
+
+
+/* =========================
+   3. Hero Section
+========================= */
+.hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    min-height: 85vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 60px 20px;
+
+    color: white;
+
+    background:
+        radial-gradient(ellipse at 50% 35%,
+            #0879ad 0%,
+            transparent 55%),
+        linear-gradient(
+            180deg,
+            #061326 0%,
+            #073b65 55%,
+            #020b19 100%
+        );
+}
+.hero::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    bottom: 20%;
+    left: 0;
+    width: 100%;
+    height: 45%;
+
+    background:
+        repeating-linear-gradient(
+            0deg,
+            transparent 0 12px,
+            rgba(0, 195, 255, 0.35) 13px 15px
+        ),
+        linear-gradient(
+            90deg,
+            #020b19 0 5%,
+            #07517b 5% 10%,
+            #020b19 10% 18%,
+            #06385f 18% 24%,
+            #020b19 24% 32%,
+            #07517b 32% 38%,
+            #020b19 38% 46%,
+            #06456c 46% 54%,
+            #020b19 54% 62%,
+            #07517b 62% 70%,
+            #020b19 70% 80%,
+            #06456c 80% 88%,
+            #020b19 88% 100%
+        );
+
+    opacity: 0.85;
+}
+.hero::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 20%;
+
+    background:
+        repeating-linear-gradient(
+            180deg,
+            rgba(0, 195, 255, 0.35) 0 2px,
+            transparent 3px 12px
+        ),
+        linear-gradient(
+            180deg,
+            #07517b,
+            #020b19
+        );
+
+    opacity: 0.65;
+}
+
+/* Button */
+
+.button {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 14px 30px;
+
+    background-color: #ffffff;
+    color: #064b91;
+
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 6px;
+}
+
+.button:hover {
+    background-color:38bdf8;
+    color: 0f172a;
+    box-shadow: 0 0 30px 38bdf8;
+    transform: translate(-2px);
+   
+}
+
+/* =========================
+   4. Footer
+========================= */
+
+footer {
+    background-color: #064b91;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
+/* =========================
+   5. about
+========================= */
+
+.about{
+    flex: 1.5;
+    color: #ffffff;
+   min-height: 100vh;
+   background-image:
+        url("../images/2.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;     
+}
+.about-container {
+    max-width: 1200px;
+    margin: 0 auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+.about-photo {
+    flex: 1;
+}
+.about-photo img {
+    width: 100%;
+    max-width: 200px;
+    height: 200px;
+    padding: 20px;
+    margin-top: 20px;
+
+    object-fit: cover;
+
+    border: 6px solid #e4e4de;
+    border-radius: 25px;
+
+    box-shadow: 0 10px 30px
+        rgba(38, 75, 162, 0.25);
+        }
+        .about h1{
+            text-align: center;
+            margin-top: auto;
+            font-size: 32px;
+        }
+    
+.about p {
+    color: #ffffff;
+    background:   #72afd3,;
+    text-align: center;
+    margin: 20px;
+    padding: 25px;
+    border-radius: 12px;
+    line-height: 1.8;
+   
+}
+
+/* =========================
+   6. Experience Grid
+========================= */
+
+.experience-grid {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 25px;
+    align-items: stretch;
+}
+
+.experience-card {
+    flex: 1;
+    min-width: 0;
+    min-height: 300px;
+
+    background-image: url("../images/4.jpg");
+    background-size: cover;
+    background-position: center;
+
+    color: #170303;
+    text-align: center;
+    padding: 20px;
+    border: 2px solid   #07517b;
+    border-radius: 15px;
+    margin: auto;
+}
+.experience-card h2{
+    font-size: 20px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+.experience-intro{
+    font-size: 20px;
+    color: rgb(196, 201, 114);
+    background-color: #0a3179;
+    padding: 20px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+.experience-container h1 {
+    text-align: center;
+    font-size: 36px;
+    color: #064b91;
+    margin-bottom: 20px;
+}
+
+/* Portfolio Gallery */
+
+
+/* =========================
+   Projects Gallery
+========================= */
+
+/* Portfolio */
+.portfolio {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    padding: 40px;
+    width: 100%;
+}
+.portfolio h1,
+.portfolio h2 {
+    color:   #0b496d;
+    text-align: center;
+}
+.gallery {
+    min-width: 0;
+}
+
+.grid-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.grid-container img {
+    display: block;
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* Tablet */
+@media (min-width: 768px) and (max-width: 1023px) {
+    .portfolio {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+    .portfolio {
+        grid-template-columns: 1fr;
+        padding: 20px;
+    }
+}
+
+
+/* =========================
+   Contact Page
+========================= */
+.contact {
+    padding: 60px 8%;
+    color: #0b3344;
+    background-color: #eaf3fc;
+
+    background-image:
+        linear-gradient(135deg, transparent 75%, rgba(6, 75, 145, 0.12) 75%),
+        linear-gradient(45deg, transparent 80%, rgba(59, 130, 246, 0.15) 80%),
+        linear-gradient(120deg, #eaf3fc, #ffffff);
+
+    background-size: 180px 180px, 220px 220px, cover;
+}
+
+.contact h1 {
+    text-align: center;
+    margin-bottom: 15px;
+    color:   #07517b,e;
+}
+
+.contact-intro {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.contact-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+}
+
+.contact-info,
+.contact-form {
+    background: rgba(255, 255, 255, 0.9);
+    border: 1px solid rgb(7, 53, 112);
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(38, 75, 162, 0.25);
+}
+.contact-info,
+.contact-form :hover{
+    background-color: #0f4b65;
+    color: #0f172a;
+    box-shadow: 0 0 30px #0f4b65;
+    transform: translate(-2px);
+}
+.contact-info h2,
+.contact-form h2 {
+    margin-bottom: 20px;
+    color: rgb(3, 28, 57);
+}
+
+.contact-info p {
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.contact-form input:not([type="radio"]):not([type="checkbox"]),
+.contact-form select,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #9bb9cc;
+    border-radius: 6px;
+    font: inherit;
+}
+
+.contact-form fieldset {
+    padding: 12px;
+    border: 1px solid #9bb9cc;
+    border-radius: 6px;
+}
+
+.contact-form fieldset label {
+    margin-right: 20px;
+}
+
+.checkbox-label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.contact-info,
+.contact-form {
+    flex: 1;
+    min-width: 0;
+    padding: 30px;
+
+    background: rgba(255, 255, 255, 0.9);
+    border: 1px solid #073570;
+    border-radius: 18px;
+
+    box-shadow: 0 10px 30px rgba(38, 75, 162, 0.25);
+
+    transition: all 0.3s ease;
+}
+
+/* Hover Effect */
+
+.contact-info:hover,
+.contact-form:hover {
+    background-color:#21578e;
+    color: #0f172a;
+
+    box-shadow: 0 0 30px#21578e;
+
+    transform: translateY(-5px);
+}
+/* Responsive Contact Page */
+
+@media (max-width: 767px) {
+    .contact-container {
+        flex-direction: column;
+    }
+
+    .contact-info,
+    .contact-form {
+        width: 100%;
+    }
+}
+/* =========================
+ Responsive Design
+========================= */
+
+@media (max-width: 750px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero h2 {
+        font-size: 18px;
+    }
+}
+
+/* =========================
+   Desktop Design
+   1024px – 1439px
+========================= */
+@media (min-width: 1024px) and (max-width: 1439px) {
+  .experience-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .portfolio {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .experience-card {
+    min-height: 250px;
+  }
+}
+/* =========================
+   Large Desktop Design
+   1440px and above
+========================= */
+@media (min-width: 1440px) {
+  body {
+    max-width: 1800px;
+    margin: 0 auto;
+  }
+  .experience-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .portfolio {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}/*# sourceMappingURL=style.css.map */

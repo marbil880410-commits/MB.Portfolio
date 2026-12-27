@@ -1,0 +1,25 @@
+
+/* =========================
+   1. Variables
+========================= */
+
+$primary-color: #064b91;
+$secondary-color: #07517b;
+$light-color: #ffffff;
+$text-color: whitesmoke;
+
+
+/* =========================
+   2. Global Styles
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: $text-color;
+}

@@ -1,0 +1,21 @@
+/* =========================
+   Large Desktop Design
+   1440px and above
+========================= */
+
+@media (min-width: 1440px) {
+
+    body {
+        max-width: 1800px;
+        margin: 0 auto;
+    }
+
+    .experience-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .portfolio {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+}

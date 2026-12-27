@@ -1,0 +1,20 @@
+/* =========================
+   Desktop Design
+   1024px – 1439px
+========================= */
+
+@media (min-width: 1024px) and (max-width: 1439px) {
+
+    .experience-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .portfolio {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .experience-card {
+        min-height: 250px;
+    }
+
+}
