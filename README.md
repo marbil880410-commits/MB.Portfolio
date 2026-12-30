@@ -63,6 +63,11 @@ The website is designed and tested at different screen sizes.
 
 ![Large desktop screenshot](images/large-desktop.png)
 
+## Lighthouse Performance Report
+
+![Lighthouse Performance Report](images/Lighthouse.png)
+
+
 The Experience section uses CSS Grid to adjust the number of columns according to the screen width.
 
 The responsive design is created using Sass media queries.
